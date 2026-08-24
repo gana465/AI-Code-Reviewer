@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Code Reviewer</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+        AI Code Reviewer
+    </div>
+
+    <div class="nav-right">
+        <span class="status"></span>
+    </div>
+</nav>
+
+<main class="container">
+
+    <section class="hero">
+        <h1>Code Review Assistant</h1>
+
+        <p>
+            Analyze source code for bugs, performance bottlenecks,
+            security risks, code smells, and maintainability issues.
+        </p>
+    </section>
+
+    <section class="upload-section">
+
+        <div class="section-header">
+            <h2>Upload Source Code</h2>
+        </div>
+
+        <label class="dropzone">
+
+            <input type="file" id="fileInput">
+
+            <div class="dropzone-content">
+                <h3>Select a file</h3>
+                <p>
+                    Supported formats:
+                    .py, .java, .c, .cpp, .js, .html, .css
+                </p>
+            </div>
+
+        </label>
+
+        <div id="fileDetails"></div>
+
+    </section>
+
+    <section class="code-section">
+
+        <div class="section-header">
+            <h2>Source Code</h2>
+        </div>
+
+        <div class="editor-container">
+            <pre id="codePreview">
+Upload a source file to preview code.
+            </pre>
+        </div>
+
+    </section>
+
+    <div class="action-container">
+
+        <button class="review-btn"
+                onclick="reviewCode()">
+            Review Code
+        </button>
+
+    </div>
+
+    <div id="loader" class="loader-container hidden">
+
+    <div class="loader-spinner"></div>
+
+    <div class="loader-content">
+        <h3>Analyzing Code</h3>
+        <p>Please wait while the AI reviews your source code.</p>
+    </div>
+
+</div>
+
+    <section class="review-section">
+
+        <div class="section-header">
+            <h2>Analysis Result</h2>
+        </div>
+
+        <div class="report-container">
+    <div id="reviewResult"></div>
+</div>
+
+    </section>
+
+    <a id="downloadBtn"
+       class="download-btn hidden">
+        Download Report
+    </a>
+
+</main>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

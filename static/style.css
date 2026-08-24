@@ -1,0 +1,301 @@
+:root{
+    --bg:#0b1220;
+    --surface:#111827;
+    --surface-light:#1f2937;
+    --border:#2d3748;
+    --primary:#2563eb;
+    --primary-hover:#1d4ed8;
+    --text:#f8fafc;
+    --muted:#94a3b8;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter',sans-serif;
+    min-height:100vh;
+}
+
+/* NAVBAR */
+
+.navbar{
+    height:70px;
+    border-bottom:1px solid var(--border);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 40px;
+
+    background:rgba(11,18,32,.95);
+
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:1.2rem;
+    font-weight:700;
+}
+
+.status{
+    color:var(--muted);
+    font-size:.9rem;
+}
+
+/* CONTAINER */
+
+.container{
+    width:min(1200px,92%);
+    margin:40px auto;
+}
+
+/* HERO */
+
+.hero{
+    margin-bottom:35px;
+}
+
+.hero h1{
+    font-size:2.6rem;
+    margin-bottom:12px;
+    font-weight:700;
+}
+
+.hero p{
+    color:var(--muted);
+    line-height:1.8;
+    max-width:750px;
+}
+
+/* CARDS */
+
+.upload-section,
+.code-section,
+.review-section{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:16px;
+    margin-bottom:25px;
+    overflow:hidden;
+}
+
+.section-header{
+    padding:20px 25px;
+    border-bottom:1px solid var(--border);
+}
+
+.section-header h2{
+    font-size:1rem;
+    font-weight:600;
+}
+
+/* DROPZONE */
+
+.dropzone{
+    display:block;
+    padding:40px;
+    cursor:pointer;
+}
+
+.dropzone input{
+    display:none;
+}
+
+.dropzone-content{
+    border:2px dashed #334155;
+    border-radius:12px;
+    text-align:center;
+    padding:45px;
+    transition:.3s;
+}
+
+.dropzone-content:hover{
+    border-color:var(--primary);
+}
+
+.dropzone-content h3{
+    margin-bottom:10px;
+    font-weight:600;
+}
+
+.dropzone-content p{
+    color:var(--muted);
+}
+
+#fileDetails{
+    padding:0 25px 25px;
+    color:var(--muted);
+}
+
+/* CODE EDITOR */
+
+.editor-container{
+    padding:20px;
+}
+
+#codePreview{
+    background:#020617;
+    border:1px solid var(--border);
+    border-radius:12px;
+
+    padding:20px;
+
+    min-height:350px;
+    max-height:600px;
+
+    overflow:auto;
+
+    white-space:pre-wrap;
+    line-height:1.6;
+
+    color:#e2e8f0;
+}
+
+/* BUTTON */
+
+.action-container{
+    margin:30px 0;
+}
+
+.review-btn{
+    background:var(--primary);
+    color:white;
+
+    border:none;
+    border-radius:10px;
+
+    padding:14px 26px;
+
+    font-size:.95rem;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s;
+}
+
+.review-btn:hover{
+    background:var(--primary-hover);
+}
+
+/* REVIEW RESULT */
+
+#reviewResult{
+    padding:25px;
+    line-height:1.8;
+    white-space:pre-wrap;
+    color:#e2e8f0;
+}
+
+/* DOWNLOAD */
+
+.download-btn{
+    display:inline-block;
+
+    margin-top:10px;
+
+    background:#059669;
+    color:white;
+
+    text-decoration:none;
+
+    padding:14px 22px;
+
+    border-radius:10px;
+}
+
+/* LOADER */
+
+#loader{
+    text-align:center;
+    margin:25px 0;
+}
+
+.spinner{
+    width:38px;
+    height:38px;
+
+    border:4px solid #334155;
+    border-top:4px solid var(--primary);
+
+    border-radius:50%;
+
+    margin:auto;
+
+    animation:spin 1s linear infinite;
+}
+
+#loader p{
+    margin-top:10px;
+    color:var(--muted);
+}
+
+.hidden{
+    display:none;
+}
+
+@keyframes spin{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .navbar{
+        padding:0 20px;
+    }
+
+    .hero h1{
+        font-size:2rem;
+    }
+
+    .dropzone{
+        padding:20px;
+    }
+
+    .dropzone-content{
+        padding:30px;
+    }
+}
+.report-container{
+    background:#0f172a;
+    border:1px solid #334155;
+    border-radius:12px;
+    padding:25px;
+    margin-top:20px;
+}
+
+#reviewResult{
+    white-space:pre-wrap;
+    line-height:1.8;
+    color:#e2e8f0;
+    font-size:15px;
+}
+
+.report-section{
+    margin-bottom:25px;
+}
+
+.report-title{
+    color:#60a5fa;
+    font-size:18px;
+    font-weight:600;
+    margin-bottom:12px;
+    border-bottom:1px solid #334155;
+    padding-bottom:8px;
+}

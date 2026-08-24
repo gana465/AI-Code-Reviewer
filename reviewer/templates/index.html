@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Code Reviewer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>Project Info</h2>
+
+    <div class="info-box">
+        <h3>AI Code Reviewer</h3>
+
+        <p><b>Supported Languages:</b></p>
+
+        <ul>
+            <li>Python</li>
+            <li>Java</li>
+            <li>C</li>
+            <li>C++</li>
+            <li>JavaScript</li>
+            <li>HTML</li>
+            <li>CSS</li>
+        </ul>
+
+        <p>Version 1.0</p>
+    </div>
+</div>
+
+<div class="main">
+
+    <h1>💻 AI Code Reviewer</h1>
+
+    <h3>Upload your source code and get an AI-powered review.</h3>
+
+    <hr>
+
+    <input type="file" id="fileInput">
+
+    <div id="fileDetails"></div>
+
+    <h3>Source Code</h3>
+
+    <pre id="codePreview"></pre>
+
+    <button onclick="reviewCode()">
+        Review Code
+    </button>
+
+    <div id="loader" class="hidden">
+        Analyzing code...
+    </div>
+
+    <div id="reviewResult"></div>
+
+    <a id="downloadBtn"
+       class="download-btn hidden">
+       Download Review Report
+    </a>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
